@@ -1,51 +1,24 @@
-# 👋 Hi, I'm Aadish
+# Hi, I'm Aadish Jain 👋
 
-- 🎓 **Bachelor’s in Engineering** (Electronics & Instrumentation, Minor in CS) from **IET DAVV, Indore**.
-- 💻 **Backend Engineer** with strong experience in **Rust** and high-performance distributed systems.
-- 🌐 **Blockchain Engineer** with **3+ years** of experience in:
-  - Cross-chain bridges & interoperability infrastructure
-  - DeFi protocols (AMMs, lending, leverage, flash loans)
-  - Smart contracts, on-chain governance, and NFT standards
-  - Blockchain data indexers and scalable backend APIs
+**AI Engineer | Generative AI, RAG & LLM Agents | Python, FastAPI, LangChain/LangGraph**
 
-- 🚀 Passionate about building **secure, scalable, and gas-efficient blockchain systems**, with a strong focus on production reliability and DevOps best practices.
+Bengaluru-based engineer with ~2 years building production LLM applications on a backend foundation (Python + TypeScript). Immediate joiner.
 
----
+🌐 **Portfolio:** https://aadish01.github.io/  
+💼 **LinkedIn:** https://www.linkedin.com/in/aadish0101/  
+📧 aadish.dev01@gmail.com
 
-## 🛠 Tech Stack
+## What I build
+- **RAG systems** — production knowledge assistant over 50K+ documents serving up to 10K users: hybrid search, reranking, incremental indexing, cited answers
+- **LLM agents** — LangChain/LangGraph multi-step agents with MCP/tool calling, guardrails, human approval for data-changing actions
+- **Backend APIs** — Python/FastAPI, TypeScript/Node/NestJS, PostgreSQL/pgvector, Redis, Docker, CI/CD
+- **Evals & observability** — 300+ case evaluation suites run on every prompt/retrieval change
 
-### Languages
-- **Solidity**, **Rust**, **TypeScript/JavaScript**, **Python**, **Go**, **C++**
+## Featured project
+🎬 **AnimeStudio** — turns a script into an animated episode with open-weight video models, orchestrated with Temporal. https://github.com/Aadish01/animestudio
 
-### Blockchain & Protocols
-- **Ethereum**, **Polygon**, **Optimism**, **Bitcoin**, **Ripple**
-- **Substrate**, **IPFS**, **USDT**
-- **AMMs**, **Lending Protocols**, **Flash Loans**, **Cross-chain Bridges**
-
-### Frameworks & Libraries
-- **Hardhat**, **Foundry**, **Truffle**
-- **Node.js**, **NestJS**, **Express**
-- **React**, **Django**, **Ruby on Rails**
-- **Actix Web**, **Axum**, **Tokio**
-
-### Tools & Platforms
-- **Docker**, **Kubernetes**, **CI/CD**
-- **AWS**, **GCP**, **IBM Cloud**
-- **Git**, **GitHub**, **GitLab**, **Bitbucket**
-- **Tenderly**, **Slither**, **OpenZeppelin**, **Defender**
-- **Ganache**, **Remix**, **Etherscan**, **MetaMask**
-- **Postman**, **Swagger**, **JIRA**
-
-### Databases
-- **PostgreSQL**, **MongoDB**, **SQLite**
+## Stack
+Python · FastAPI · LangChain · LangGraph · RAG · Azure OpenAI / OpenAI / Claude / Gemini APIs · TypeScript · React/Next.js · Node/NestJS · PostgreSQL/pgvector · Redis · Docker · GitHub Actions
 
 ---
-
-## 📬 Let's Connect
-
-Thanks for stopping by!  
-Feel free to connect with me on:
-
-- 🔗 [LinkedIn](https://www.linkedin.com/in/aadish0101)
-- 🐙 [GitHub](https://github.com/Aadish01)
-- ✉️ Email: aadish.dev01@gmail.com
+*Open to AI Engineer / Forward Deployed Engineer roles — Bengaluru or remote (India).*
